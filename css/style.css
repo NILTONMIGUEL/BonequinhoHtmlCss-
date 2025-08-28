@@ -1,0 +1,55 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: black;
+    width:500px;
+    height:500px;
+    margin:20px auto;
+    padding:30px;
+    
+}
+.box{
+    background-color: white;
+    width: 440px;
+    height:440px;
+    
+}
+.box .rosto{
+    padding:20px;
+}
+.box .rosto .olhos{
+    width: 40px;
+    height: 50px;
+    background-color: black;
+}
+.box .rosto .olhos:nth-of-type(1){
+    float: left;
+}
+.box .rosto .olhos:nth-of-type(2){
+    float: right;
+}
+.box .rosto .olhos .pupila{
+    width: 20px;
+    height: 30px;
+    background-color: rgb(167, 162, 162);
+}
+.box .boca{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: black;
+    margin: 80px auto;
+    position: relative;
+}
+.box .lingua{
+    position: absolute;
+    width: 80px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: red;
+    margin: 60px 0 0 10px;
+}
+
